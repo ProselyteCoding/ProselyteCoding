@@ -18,7 +18,7 @@
 
 ###
 
-  - 2026.1 ～ 2026.8 🎵 ByteDance TikTok Intern
+  - 2026.1 ～ 2026.8 🎵 ByteDance TikTok Intern —— FE & Agent
 
 ###
 	
